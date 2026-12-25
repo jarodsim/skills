@@ -1,0 +1,9 @@
+# Nucleo rapido para leitura de PCM, silencio, clipping, DC offset e loop
+numpy>=1.26.0
+soundfile>=0.12.1
+
+# Analise espectral e acustica (brilho, ataque/onset, textura)
+librosa>=0.10.2
+
+# Normalizacao de volume (EBU R128 / LUFS) em dois passos
+ffmpeg-normalize>=1.28.0
